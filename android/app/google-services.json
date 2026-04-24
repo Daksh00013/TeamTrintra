@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "949188812157",
+    "project_id": "gassathi",
+    "storage_bucket": "gassathi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949188812157:android:32a4aa9279858d65b84014",
+        "android_client_info": {
+          "package_name": "com.example.trinetra_lpg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAD0VJVmOdpWEQTvLaUIxYbh3On1HI-NWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
